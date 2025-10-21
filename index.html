@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ekstrakurikuler MAN 2 Jembrana</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f9f8;
+    }
+
+    .container-ekstra {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+      box-sizing: border-box;
+    }
+
+    .ekstra {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .ekstra:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .ekstra img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      font-size: 18px;
+      font-weight: 600;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 12px;
+    }
+
+    .ekstra:hover .overlay {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 style="text-align:center; color:#1d3c35;">FASILITAS / EKSTRAKURIKULER</h2>
+
+  <div class="container-ekstra">
+    <div class="ekstra">
+      <img src="https://i.imgur.com/LlIOUN2.jpeg" alt="E-Sport">
+      <div class="overlay">E-Sport</div>
+    </div>
+    <div class="ekstra">
+      <img src="https://i.imgur.com/pp61gyF.jpeg" alt="Pramuka">
+      <div class="overlay">Pramuka</div>
+    </div>
+    <div class="ekstra">
+      <img src="https://i.imgur.com/EwLFlqw.jpeg" alt="Paskibra">
+      <div class="overlay">Paskibra</div>
+    </div>
+    <div class="ekstra">
+      <img src="http://i.imgur.com/eX90of6.jpeg" alt="PMR">
+      <div class="overlay">PMR</div>
+    </div>
+  </div>
+
+</body>
+</html>
